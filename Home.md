@@ -37,7 +37,7 @@ Welcome to the p1_g3 wiki!
 |----|---------------
 |Zahtjev|Bodovna skala.
 |Obrazloženje| Softver bi trebao omogućiti definiranje bodovne skale za ocjene, te bi trebao koristiti definiranu skalu za izračunavanje prijedloga ocjene za studenta.
-|Način provjere|Provjera dokumentacije sustava kako bi se utvrdilo postoje li funkcionalnosti za evidenciju elemenata praćenja te koje su njihove karakteristike i mogućnosti.Testiranje funkcionalnosti sustava koja omogućuje korisnicima da kreiraju i uređuju evidenciju elemenata praćenja. Provjera mogućnosti pretraživanja i filtriranja evidencije elemenata praćenja te mogućnosti izvještavanja o njoj.
-|Prioritet [1-5]| 1 - najveći prioritet
+|Način provjere|Provjera postojeće politike i pravila fakulteta ili škole u vezi s bodovnom skalom kako bi se osiguralo da se korisnički zahtjev usklađuje s postojećim standardima. Ispitivanje postojećeg softvera za upravljanje bodovnom skalom kako bi se osiguralo da se korisnički zahtjev može lako integrirati u postojeći sustav.
+|Prioritet [1-5]| 3 - srednje bitan prioritet
 |Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
 
