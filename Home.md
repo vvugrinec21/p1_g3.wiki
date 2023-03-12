@@ -11,4 +11,8 @@ Welcome to the p1_g3 wiki!
 
 |Identifikator|1
 |----|---------------
-
+|Zahtjev|
+|Obrazloženje|
+|Način provjere|
+|Prioritet [1-5]|
+|Izvor/porijeklo|
