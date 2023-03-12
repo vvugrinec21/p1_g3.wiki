@@ -45,7 +45,7 @@ Welcome to the p1_g3 wiki!
 |----|---------------
 |Zahtjev|Mogućnost kreiranja izvještaja
 |Obrazloženje| Softver bi trebao omogućiti automatizirane izvještaje o ocjenama i uspjehu studenata, koje bi mogli koristiti nastavnici i uprava fakulteta.
-|Način provjere|Testiranje funkcionalnosti izvještavanja: Provjera da li je sustav u stanju generirati izvještaje u željenom formatu (npr. Excel, PDF, CSV), sa željenim sadržajem (npr. statistika o uspješnosti studenata, popis upisanih studenata, popis položenih ispita) i sa željenim filterima (npr. po kolegiju, po profesoru, po studentu).
+|Način provjere|Testiranje funkcionalnosti izvještavanja: Provjera da li je sustav u stanju generirati izvještaje u željenom formatu (npr. Excel, PDF, CSV), sa željenim sadržajem (npr. statistika o uspješnosti studenata, popis upisanih studenata, popis položenih ispita) i sa željenim filterima (npr. po profesoru, po studentu).
 |Prioritet [1-5]| 2 - bitan prioritet
 |Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
 
@@ -54,8 +54,25 @@ Welcome to the p1_g3 wiki!
 |----|---------------
 |Zahtjev|Sigurnost podataka:
 |Obrazloženje| Softver bi trebao osigurati da se podaci vezani uz ocjene studenata čuvaju sigurno, te da pristup evidenciji imaju samo ovlašteni nastavnici.
-|Način provjere|Testiranje funkcionalnosti izvještavanja: Provjera da li je sustav u stanju generirati izvještaje u željenom formatu (npr. Excel, PDF, CSV), sa željenim sadržajem (npr. statistika o uspješnosti studenata, popis upisanih studenata, popis položenih ispita) i sa željenim filterima (npr. po profesoru, po studentu).
+|Način provjere|Provjera sustava za upravljanje pristupom kako bi se osiguralo da samo ovlašteni korisnici imaju pristup osjetljivim podacima. Potrebno je provjeriti jesu li implementirane adekvatne kontrole pristupa na svim razinama, kao što su autentifikacija, autorizacija i provjera identiteta. Provjera da su osjetljivi podaci kriptirani na prijenosu i mirovanju kako bi se osiguralo da samo ovlašteni korisnici mogu pristupiti tim podacima. Potrebno je provjeriti je li kriptiranje primijenjeno na sve relevantne podatke i da li se koristi kriptografija visoke razine.
+|Prioritet [1-5]| 1 - najveći prioritet
+|Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
+
+|Identifikator|7
+|----|---------------
+|Zahtjev|Prilagodba modela praćenja
+|Obrazloženje| Softver bi trebao omogućiti nastavnicima da mogu mijenjati modele praćenja za kolegij Programsko inženjerstvo, uključujući definiranje elemenata praćenja i bodovne skale.
+|Način provjere|Provjera postojećeg model praćenja kako bi se utvrdilo koliko je fleksibilan i može li se lako prilagoditi.
 |Prioritet [1-5]| 2 - bitan prioritet
 |Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
+
+|Identifikator|8
+|----|---------------
+|Zahtjev|Prikaz studenata bez uvjeta za potpis
+|Obrazloženje| Softver bi trebao omogućiti nastavnicima prikaz studenata koji nisu ispunili uvjete za potpis prije otvaranja roka za kontinuirano praćenje. I filtriranje studenata na temelju da li student ima popis ili nema.
+|Način provjere|Izrada primjea učenika koji ima ocjene dovoljne za prolazak kolegija, ali nije ispunio uvjete za potpis. Provjera da li se taj student pojavljuje u prikazu koji ne sadrži uvjete za potpis.
+|Prioritet [1-5]| 2 - bitan prioritet
+|Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
+
 
 
