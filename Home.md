@@ -24,3 +24,20 @@ Welcome to the p1_g3 wiki!
 |Način provjere|Provjera dokumentacije sustava kako bi se utvrdilo postoje li funkcionalnosti za evidenciju elemenata praćenja te koje su njihove karakteristike i mogućnosti.Testiranje funkcionalnosti sustava koja omogućuje korisnicima da kreiraju i uređuju evidenciju elemenata praćenja. Provjera mogućnosti pretraživanja i filtriranja evidencije elemenata praćenja te mogućnosti izvještavanja o njoj.
 |Prioritet [1-5]| 1 - najveći prioritet
 |Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
+
+|Identifikator|3
+|----|---------------
+|Zahtjev|Unos ocjena.
+|Obrazloženje| Softver ima mogućnost da nastavnici preko njega mogu unositi ocjene za svakog studenta i svaki element praćenja, te mogućnost praćenja koji je nastavnik unio koje bodove.
+|Način provjere|Testiranje funkcionalnosti unosa ocjena - Korisnicki interface bi trebao omogučavati unos ocjena za sve studente koji su upisani u kolegij. Korisnik bi trebao biti u mogučnosti odabrati studenta, odabrati vrstu ocjene (npr. kolokvij, zavrsni ispit, itd.) i unijeti odgovarajuću ocjenu. Ocjena bi trebala biti spremljena u bazu podataka. Provjera ispravnosti unesenih podataka: Nakon unosa ocjena, potrebno je provjeriti jesu li unesene ispravne vrijednosti. Ocjene bi trebale biti u skladu s definiranim rasponom (npr. 1-5) i tipom ocjene (npr. numericka, slovna). Provjeriti je li sve potrebne informacije unesene za svakog studenta.
+|Prioritet [1-5]| 1 - najveći prioritet
+|Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
+
+|Identifikator|4
+|----|---------------
+|Zahtjev|Bodovna skala.
+|Obrazloženje| Softver bi trebao omogućiti definiranje bodovne skale za ocjene, te bi trebao koristiti definiranu skalu za izračunavanje prijedloga ocjene za studenta.
+|Način provjere|Provjera dokumentacije sustava kako bi se utvrdilo postoje li funkcionalnosti za evidenciju elemenata praćenja te koje su njihove karakteristike i mogućnosti.Testiranje funkcionalnosti sustava koja omogućuje korisnicima da kreiraju i uređuju evidenciju elemenata praćenja. Provjera mogućnosti pretraživanja i filtriranja evidencije elemenata praćenja te mogućnosti izvještavanja o njoj.
+|Prioritet [1-5]| 1 - najveći prioritet
+|Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
+
