@@ -41,3 +41,21 @@ Welcome to the p1_g3 wiki!
 |Prioritet [1-5]| 3 - srednje bitan prioritet
 |Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
 
+|Identifikator|5
+|----|---------------
+|Zahtjev|Mogućnost kreiranja izvještaja
+|Obrazloženje| Softver bi trebao omogućiti automatizirane izvještaje o ocjenama i uspjehu studenata, koje bi mogli koristiti nastavnici i uprava fakulteta.
+|Način provjere|Testiranje funkcionalnosti izvještavanja: Provjera da li je sustav u stanju generirati izvještaje u željenom formatu (npr. Excel, PDF, CSV), sa željenim sadržajem (npr. statistika o uspješnosti studenata, popis upisanih studenata, popis položenih ispita) i sa željenim filterima (npr. po kolegiju, po profesoru, po studentu).
+|Prioritet [1-5]| 2 - bitan prioritet
+|Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
+
+
+|Identifikator|6
+|----|---------------
+|Zahtjev|Sigurnost podataka:
+|Obrazloženje| Softver bi trebao osigurati da se podaci vezani uz ocjene studenata čuvaju sigurno, te da pristup evidenciji imaju samo ovlašteni nastavnici.
+|Način provjere|Testiranje funkcionalnosti izvještavanja: Provjera da li je sustav u stanju generirati izvještaje u željenom formatu (npr. Excel, PDF, CSV), sa željenim sadržajem (npr. statistika o uspješnosti studenata, popis upisanih studenata, popis položenih ispita) i sa željenim filterima (npr. po profesoru, po studentu).
+|Prioritet [1-5]| 2 - bitan prioritet
+|Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
+
+
