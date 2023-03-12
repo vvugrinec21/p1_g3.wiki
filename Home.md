@@ -7,7 +7,7 @@ Welcome to the p1_g3 wiki!
 Softver bi riješio i probleme s kojima se nastavnici trenutno susreću kada koriste tablični kalkulator, kao što su zahtjevna procedura postavljanja kalkulatora za svaku akademsku godinu, nedostatak automatiziranih izvještaja i složena prilagodba u slučaju izmjena u modelu praćenja.
 
 Kako bi se osigurala sigurnost i privatnost podataka, softver bi imao ograničen pristup i omogućio bi samo nastavnicima pristup evidenciji. Također bi omogućio nastavnicima da kreiraju popis studenata koji nisu ostvarili uvjete za potpis i da prikažu detaljne rezultate kontinuiranog praćenja za sve studente koji su ostvarili pravo na potpis.U konačnici, softver bi poboljšao učinkovitost i točnost evidencije bodova studenata te bi olakšao proces ocjenjivanja i davanja zaključnih ocjena.
-//C#, .NET framework 4.8, Microsoft SQL
+
 |2.2.|Funkcije prozivoda|
 
 
