@@ -11,8 +11,8 @@ Welcome to the p1_g3 wiki!
 
 |Identifikator|1
 |----|---------------
-|Zahtjev|
-|Obrazloženje|
-|Način provjere|
-|Prioritet [1-5]|
-|Izvor/porijeklo|
+|Zahtjev|Mogućnost evidentiranja studenata koji su upisani na kolegij Programsko inženjerstvo na početku akademske godine.
+|Obrazloženje| Evidentiranje studenata koji su upisani na kolegij Programsko inženjerstvo na početku akademske godine omogućuje fakultetu da lakše upravlja popunjenosti kolegija. Ako je veliki broj studenata upisan na kolegij, to bi moglo utjecati na kvalitetu nastave i moglo bi dovesti do problema s rasporedom i dostupnošću resursa. Mogućnost praćenja broja studenata omogućuje fakultetu da planira raspored i kapacitet kolegija.
+|Način provjere|Provjeravanje postojećih baza podataka, popisa ili evidencija studenata kako bi se utvrdilo jesu li upisani na kolegij Programsko inženjerstvo na početku akademske godine.
+|Prioritet [1-5]| 1 - najveći prioritet
+|Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
