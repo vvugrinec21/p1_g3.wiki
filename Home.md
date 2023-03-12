@@ -74,5 +74,15 @@ Welcome to the p1_g3 wiki!
 |Prioritet [1-5]| 2 - bitan prioritet
 |Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
 
+|Identifikator|9
+|----|---------------
+|Zahtjev|Prikaz detaljnih rezultata
+|Obrazloženje| Softver bi trebao omogućiti nastavnicima prikaz studenata koji nisu ispunili uvjete za potpis prije otvaranja roka za kontinuirano praćenje. I filtriranje studenata na temelju da li student ima popis ili nema.
+|Način provjere|Izrada primjea učenika koji ima ocjene dovoljne za prolazak kolegija, ali nije ispunio uvjete za potpis. Provjera da li se taj student pojavljuje u prikazu koji ne sadrži uvjete za potpis.
+|Prioritet [1-5]| 2 - bitan prioritet
+|Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
+
+
+
 
 
