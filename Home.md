@@ -21,7 +21,6 @@ Welcome to the p1_g3 wiki!
 |----|---------------
 |Zahtjev|Evidencija elementa praćenja.
 |Obrazloženje| Softver ima mogućnost definiranja elemenata praćenja kolegija Programsko inženjerstvo, maksimalni broj bodova za svaki element praćenja, minimalni broj bodova potreban za potpis i minimalni broj bodova potreban za ocjenu.
-|Način provjere| Provjera dokumentacije sustava kako bi se utvrdilo postoje li funkcionalnosti za evidenciju elemenata praćenja te koje su njihove karakteristike i mogućnosti.Testiranje funkcionalnosti sustava koja omogućuje korisnicima da kreiraju i uređuju evidenciju elemenata praćenja.
-Provjera mogućnosti pretraživanja i filtriranja evidencije elemenata praćenja te mogućnosti izvještavanja o njoj.
+|Način provjere|Provjera dokumentacije sustava kako bi se utvrdilo postoje li funkcionalnosti za evidenciju elemenata praćenja te koje su njihove karakteristike i mogućnosti.Testiranje funkcionalnosti sustava koja omogućuje korisnicima da kreiraju i uređuju evidenciju elemenata praćenja. Provjera mogućnosti pretraživanja i filtriranja evidencije elemenata praćenja te mogućnosti izvještavanja o njoj.
 |Prioritet [1-5]| 1 - najveći prioritet
 |Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
