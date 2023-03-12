@@ -77,9 +77,9 @@ Welcome to the p1_g3 wiki!
 |Identifikator|9
 |----|---------------
 |Zahtjev|Prikaz detaljnih rezultata
-|Obrazloženje| Softver bi trebao omogućiti nastavnicima prikaz studenata koji nisu ispunili uvjete za potpis prije otvaranja roka za kontinuirano praćenje. I filtriranje studenata na temelju da li student ima popis ili nema.
-|Način provjere|Izrada primjea učenika koji ima ocjene dovoljne za prolazak kolegija, ali nije ispunio uvjete za potpis. Provjera da li se taj student pojavljuje u prikazu koji ne sadrži uvjete za potpis.
-|Prioritet [1-5]| 2 - bitan prioritet
+|Obrazloženje| Softver bi trebao omogućiti nastavnicima prikaz detaljnih rezultata kontinuiranog praćenja za sve studente koji su ostvarili pravo na potpis, što bi im bilo potrebno za potrebe upisa ocjene/provedbe usmenog ispita na rokovima za kontinuirano praćenje.
+|Način provjere|Provjeriti može li korisnik pristupiti detaljnim rezultatima, je li prikazan ispravan i potpun set podataka i može li korisnik sortirati, filtrirati ili pretraživati ove podatke na različite načine.
+|Prioritet [1-5]| 4 - manje bitan prioritet
 |Izvor/porijeklo| Korisnički zahtjevi za Softver za evidenciju provedbe modela praćenja na kolegiju Programsko inženjerstvo
 
 
